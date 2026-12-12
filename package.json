@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "verify": "bun run build && bun run smoke",
     "build": "bash web/build.sh",
     "smoke": "node web/smoke.mjs"
   },
